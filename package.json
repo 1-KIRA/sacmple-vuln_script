@@ -1,0 +1,11 @@
+{
+  "name": "vulnerable-test-app",
+  "version": "1.0.0",
+  "description": "App for testing SAST/SCA scanners",
+  "main": "app.js",
+  "dependencies": {
+    "express": "4.16.0",
+    "sqlite3": "4.0.0",
+    "lodash": "4.17.4"
+  }
+}
